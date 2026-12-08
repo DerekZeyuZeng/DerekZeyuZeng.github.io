@@ -7,6 +7,12 @@ author_profile: true
 
 Notes and reflections on mathematics, physics, and beyond.
 
+## [When Proof Can Be Delegated]({{ '/thoughts/when-proof-can-be-delegated/' | relative_url }})
+
+当证明可以被委托：论数学的理解价值与数学共同体的异化
+
+[中文]({{ '/thoughts/when-proof-can-be-delegated/' | relative_url }}#chinese) · [English]({{ '/thoughts/when-proof-can-be-delegated/' | relative_url }}#english)
+
 ## [On the Recent Development of AI in Mathematics]({{ '/thoughts/ai-in-mathematics/' | relative_url }})
 
 对近期数学界中的AI的一点评述
