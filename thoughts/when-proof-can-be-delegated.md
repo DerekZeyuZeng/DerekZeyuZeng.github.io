@@ -280,6 +280,8 @@ AI 大规模生成证明的能力，就是这样一次外部冲击。它没有�
 
 > <strong>Abstract.</strong> If machines can produce and verify proofs, why understand them oneself? Mathematics studies reasoning itself, and its conclusions are conditional: to understand one is to know what it depends on, where it fails, and how to revise it when challenged. Conclusions can change hands; such understanding cannot, since every chain of trust ends in one’s own judgment. Denying its value would discredit all independent judgment, and a society that relies on such judgment should teach mathematics to everyone. Yet understanding is diffuse, slow to surface, and hard to credit, so the mathematical community rewards legible, attributable, rankable proxies. Three deviations follow: ranking people by mathematical performance, neglecting teaching and exposition, and letting solved problems stand in for understanding. Once proxies steer careers, they govern the goal they measure: a structural, not moral, alienation. AI, by separating solving from understanding, exposes the mismatch; the community must now reward understanding through argued judgments rather than new metrics.
 
+**AI Disclosure:** The English version of this essay was translated from the Chinese original by ChatGPT (OpenAI).
+
 Begin by imagining the following.
 
 A machine hands you, within seconds, a proof of a proposition you have been unable to settle for years. An independent program has checked it step by step and confirmed that not a single step is wrong. You can follow it line by line to the end, yet you cannot say why it goes the way it does. Now answer this: do you still have any reason to spend several weeks coming to understand this proof?
