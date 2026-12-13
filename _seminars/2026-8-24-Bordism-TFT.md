@@ -63,10 +63,6 @@ We begin with bordism and stable homotopy, then study TQFTs and the Cobordism Hy
 
 - [Galatius–Madsen–Tillmann–Weiss, *The Homotopy Type of the Cobordism Category*](https://arxiv.org/abs/math/0605249)
 
-### Week 14 — Extended field theories and the Cobordism Hypothesis
-
-- [Dan Freed, Lecture 24: *The Cobordism Hypothesis*](https://people.math.harvard.edu/~dafr/M392C-2012/Notes/lecture24.pdf)
-
 ## Working notes
 
 Here is the current working note for the seminar:
