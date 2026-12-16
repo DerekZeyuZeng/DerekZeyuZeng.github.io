@@ -17,6 +17,15 @@ This site is a place where I share my research, talks and presentations, reading
 
 Feel free to explore other sections for more details, and reach out via the contact links in the sidebar.
 
+我的评论
+----
+
+<div lang="zh-CN" markdown="1">
+
+各位数学学界的同仁，在这里，我不得不怀着一种近乎惶恐的心情，向大家陈述一个事实。我们曾经引以为傲的学术共同体，早已在日复一日的自我辩护中，丧失了它赖以存在的精神基础。在此，我无意争论究竟是发表制度、同行评议，还是日益荒谬的教职市场应当为此承担更多的责任——这样的争论，多少显得有些奢侈了。我只是想到，此时此刻，仍有无数年轻人，怀着对知识最朴素的敬意、对真理最诚挚的热爱，以及对学术生活近乎天真的向往，郑重其事地将自己一生中最富有创造力的岁月，托付给一个甚至已经无力解释自身存在意义的体系。每念及此，我便感到一种难以言说的悲哀。
+
+</div>
+
 From Thoughts
 ----
 
