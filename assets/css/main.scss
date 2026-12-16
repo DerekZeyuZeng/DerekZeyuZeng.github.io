@@ -61,6 +61,66 @@ mjx-container[jax="CHTML"][display="true"] {
   display: inline-block;
 }
 
+/* Bilingual opening reflection in Thoughts */
+.thoughts-commentary {
+  margin: 1.5em 0 2.5em;
+  padding: 1.5em 1.25em;
+  border-top: 1px solid var(--global-dark-border-color);
+  border-bottom: 1px solid var(--global-dark-border-color);
+  color: var(--global-text-color);
+
+  .thoughts-commentary__language {
+    margin: 0 0 0.9em;
+    font-family: $sans-serif;
+    font-size: 0.65rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  .thoughts-commentary__version p {
+    margin: 0;
+    overflow-wrap: break-word;
+  }
+
+  .thoughts-commentary__version[lang="zh-CN"] p {
+    font-family: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 2;
+    letter-spacing: 0.025em;
+    line-break: strict;
+  }
+
+  .thoughts-commentary__version[lang="en"] p {
+    font-family: "Cormorant Garamond", "Baskerville", "Palatino Linotype", Georgia, serif;
+    font-size: 1.2rem;
+    font-weight: 500;
+    line-height: 1.65;
+  }
+
+  .thoughts-commentary__version + .thoughts-commentary__version {
+    margin-top: 1.5em;
+    padding-top: 1.5em;
+    border-top: 1px solid var(--global-border-color);
+  }
+
+  .thoughts-commentary__signature {
+    margin: 1em 0 0;
+    font-family: "Cormorant Garamond", "Baskerville", Georgia, serif;
+    font-size: 1.15rem;
+    font-style: italic;
+    font-weight: 500;
+    text-align: right;
+  }
+}
+
+@media (max-width: 600px) {
+  .thoughts-commentary {
+    padding: 1.25em 0;
+  }
+}
+
 /* Homepage Springer GTM quiz result */
 .gtm-result {
   display: flex;

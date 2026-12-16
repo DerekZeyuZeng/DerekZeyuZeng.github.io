@@ -3,9 +3,12 @@ layout: archive
 title: "Thoughts"
 permalink: /thoughts/
 author_profile: true
+thoughts_commentary: true
 ---
 
 Notes and reflections on mathematics, physics, and beyond.
+
+{% include thoughts-commentary.html heading_level=2 %}
 
 ## [When Proof Can Be Delegated]({{ '/thoughts/when-proof-can-be-delegated/' | relative_url }})
 
