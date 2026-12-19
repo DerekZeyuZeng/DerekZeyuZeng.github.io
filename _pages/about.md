@@ -18,6 +18,8 @@ This site is a place where I share my research, talks and presentations, reading
 
 Feel free to explore other sections for more details, and reach out via the contact links in the sidebar.
 
+My Zariski number is 2.
+
 From Thoughts
 ----
 
